@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+  font-size: 16px;
+  font-family: "Open sans", sans-serif;
+}
+
+#main {
+  width: 710px;
+  max-width: 90%;
+  margin: 1.5rem auto;
+  padding: 25px;
+  border-radius: 5px;
+  color: #1a1a1a; /* near black for readability  */
+  background: #f4f4f4; /* soft light gray; easy on eyes */
+}
+
+#title {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 5px;
+}
+
+.sub-title {
+  font-size: 1.75rem;
+  font-weight: 300;
+  color: #4d4d4d;
+}
+
+#title,
+.sub-title {
+  text-align: center;
+}
+
+#img-div {
+  background: #e0f0ff;
+  width: 90%;
+  margin: 0 auto;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+#image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+}
+
+#img-caption {
+  text-align: right;
+  font-size: 0.95rem;
+  font-style: italic;
+  padding: 0 10px;
+}
+
+#tribute-info {
+  padding: 25px;
+  margin: 0.8rem 0;
+}
+
+p {
+  text-align: justify;
+  line-height: 1.5em;
+  margin: 15px auto;
+}
+
+h3 {
+  text-align: center;
+  font-weight: 600;
+}
+
+a {
+  color: #2a6fad;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  /* list-style-position: inside; */
+  border-left: 2px solid #d99058;
+  margin-left: 15px;
+  padding-left: 5px;
+  
+}
+
+ul li {
+    position: relative;
+  line-height: 1.5rem;
+  margin: 15px 0;
+  padding: 5px 10px 5px 20px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  border-radius: 5px;
+  will-change: transform; /* for somother transition on low-end devices */
+  
+}
+
+ul li::before {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #f4f4f4;
+    border: 2px solid #d99058;
+    border-radius: 50%;
+    left: -11px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: border-color 0.3s ease;
+}
+
+ul li:hover::before {
+    border-color: #e0f0ff;
+    cursor: pointer;
+}
+
+ul li:hover {
+  transform: scale(1.095);
+  background: #d99058;
+  cursor: pointer;
+}
+
+#quote {
+  background: #e0f0ff;
+  padding: 25px;
+  border-radius: 5px;
+  margin: 25px auto;
+  font-style: italic;
+  line-height: 1.8rem;
+}
+
+#quote footer {
+  text-align: right;
+  font-weight: bold;
+}
+
+.closing-p {
+  background: #1a1a1a;
+  color: #f4f4f4;
+  padding: 5px 2px;
+  border: none;
+  border-radius: 5px;
+  text-align: center;
+  border-left: 3px solid #2a6fad;
+}
